@@ -64,11 +64,13 @@ public class ChannelRepository {
         if (REMOTE_JSON_URL.contains("neiramerinoe99-coder")) return null;
         HttpURLConnection conn = null;
         try {
-            URL url = new URL(REMOTE_JSON_URL);
+            URL url = new URL(REMOTE_JSON_URL + "?t=" + System.currentTimeMillis());
             conn = (HttpURLConnection) url.openConnection();
             conn.setConnectTimeout(6000);
             conn.setReadTimeout(6000);
             conn.setRequestMethod("GET");
+            conn.setUseCaches(false);
+            conn.setRequestProperty("Cache-Control", "no-cache");
 
             if (conn.getResponseCode() == HttpURLConnection.HTTP_OK) {
                 return readStream(conn.getInputStream());
