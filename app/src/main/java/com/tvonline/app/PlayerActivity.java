@@ -1,0 +1,230 @@
+package com.tvonline.app;
+
+import android.annotation.SuppressLint;
+import android.content.pm.ActivityInfo;
+import android.os.Bundle;
+import android.os.Message;
+import android.view.View;
+import android.view.WindowManager;
+import android.webkit.WebChromeClient;
+import android.webkit.WebSettings;
+import android.webkit.WebView;
+import android.widget.FrameLayout;
+import android.widget.ImageButton;
+import android.widget.LinearLayout;
+import android.widget.ProgressBar;
+import android.widget.TextView;
+
+import androidx.activity.OnBackPressedCallback;
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.view.WindowCompat;
+import androidx.core.view.WindowInsetsCompat;
+import androidx.core.view.WindowInsetsControllerCompat;
+
+import com.google.android.material.chip.Chip;
+import com.google.android.material.chip.ChipGroup;
+import com.tvonline.app.model.Channel;
+import com.tvonline.app.player.AdBlocker;
+import com.tvonline.app.player.TvWebViewClient;
+
+import java.util.ArrayList;
+
+public class PlayerActivity extends AppCompatActivity {
+
+    private WebView webView;
+    private ProgressBar progressBar;
+    private LinearLayout normalContainer;
+    private FrameLayout fullscreenContainer;
+    private ChipGroup chipGroupServers;
+
+    private Channel channel;
+    private String scriptUrl;
+    private String baseOrigin;
+    private String currentEmbedId;
+
+    private View customView;
+    private WebChromeClient.CustomViewCallback customViewCallback;
+
+    @SuppressWarnings("deprecation")
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
+        setContentView(R.layout.activity_player);
+
+        channel = (Channel) getIntent().getSerializableExtra("channel");
+        scriptUrl = getIntent().getStringExtra("script_url");
+        baseOrigin = getIntent().getStringExtra("base_origin");
+        ArrayList<String> blockedDomains = getIntent().getStringArrayListExtra("blocked_domains");
+
+        if (channel == null || channel.servers.isEmpty()) {
+            finish();
+            return;
+        }
+
+        webView = findViewById(R.id.webView);
+        progressBar = findViewById(R.id.progressBar);
+        normalContainer = findViewById(R.id.normalContainer);
+        fullscreenContainer = findViewById(R.id.fullscreenContainer);
+        chipGroupServers = findViewById(R.id.chipGroupServers);
+        TextView tvChannelTitle = findViewById(R.id.tvChannelTitle);
+        ImageButton btnBack = findViewById(R.id.btnBack);
+        ImageButton btnReload = findViewById(R.id.btnReload);
+
+        tvChannelTitle.setText(channel.name);
+        btnBack.setOnClickListener(v -> finish());
+        btnReload.setOnClickListener(v -> {
+            if (currentEmbedId != null) loadChannelStream(currentEmbedId);
+        });
+
+        setupWebView(blockedDomains);
+        buildServerChips();
+
+        getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
+            @Override
+            public void handleOnBackPressed() {
+                if (customView != null) {
+                    exitFullscreen();
+                } else {
+                    finish();
+                }
+            }
+        });
+
+        loadChannelStream(channel.servers.get(0).embedId);
+    }
+
+    @SuppressLint("SetJavaScriptEnabled")
+    private void setupWebView(ArrayList<String> blockedDomains) {
+        WebSettings settings = webView.getSettings();
+        settings.setJavaScriptEnabled(true);
+        settings.setDomStorageEnabled(true);
+        settings.setMediaPlaybackRequiresUserGesture(false);
+        settings.setJavaScriptCanOpenWindowsAutomatically(false);
+        settings.setSupportMultipleWindows(true);
+        settings.setUseWideViewPort(true);
+        settings.setLoadWithOverviewMode(true);
+        settings.setMixedContentMode(WebSettings.MIXED_CONTENT_ALWAYS_ALLOW);
+
+        AdBlocker adBlocker = new AdBlocker(blockedDomains);
+        webView.setWebViewClient(new TvWebViewClient(
+                adBlocker,
+                baseOrigin,
+                () -> progressBar.setVisibility(View.GONE)
+        ));
+
+        webView.setWebChromeClient(new WebChromeClient() {
+            @Override
+            public boolean onCreateWindow(WebView view, boolean isDialog, boolean isUserGesture, Message resultMsg) {
+                // Bloquea cualquier intento de abrir ventanas emergentes (popups)
+                return false;
+            }
+
+            @Override
+            public void onShowCustomView(View view, CustomViewCallback callback) {
+                if (customView != null) {
+                    callback.onCustomViewHidden();
+                    return;
+                }
+                customView = view;
+                customViewCallback = callback;
+                normalContainer.setVisibility(View.GONE);
+                fullscreenContainer.setVisibility(View.VISIBLE);
+                fullscreenContainer.addView(customView, new FrameLayout.LayoutParams(
+                        FrameLayout.LayoutParams.MATCH_PARENT,
+                        FrameLayout.LayoutParams.MATCH_PARENT
+                ));
+                setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE);
+                hideSystemBars();
+            }
+
+            @Override
+            public void onHideCustomView() {
+                exitFullscreen();
+            }
+        });
+    }
+
+    private void buildServerChips() {
+        chipGroupServers.removeAllViews();
+        for (int i = 0; i < channel.servers.size(); i++) {
+            Channel.ServerOption option = channel.servers.get(i);
+            Chip chip = new Chip(this);
+            chip.setText(option.label);
+            chip.setCheckable(true);
+            chip.setChecked(i == 0);
+            chip.setOnClickListener(v -> loadChannelStream(option.embedId));
+            chipGroupServers.addView(chip);
+        }
+    }
+
+    private void loadChannelStream(String embedId) {
+        currentEmbedId = embedId;
+        progressBar.setVisibility(View.VISIBLE);
+
+        String safeId = embedId.replace("'", "");
+        String html = "<!DOCTYPE html><html><head>"
+                + "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no\">"
+                + "<style>"
+                + "html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #000; overflow: hidden; }"
+                + "iframe { width: 100% !important; height: 100% !important; border: none !important; }"
+                + "</style></head><body>"
+                + "<script type=\"text/javascript\">id='" + safeId + "';</script>"
+                + "<script type=\"text/javascript\" src=\"" + scriptUrl + "\"></script>"
+                + "</body></html>";
+
+        webView.loadDataWithBaseURL(baseOrigin, html, "text/html", "UTF-8", null);
+    }
+
+    private void exitFullscreen() {
+        if (customView == null) return;
+        fullscreenContainer.removeView(customView);
+        fullscreenContainer.setVisibility(View.GONE);
+        normalContainer.setVisibility(View.VISIBLE);
+        customView = null;
+        if (customViewCallback != null) {
+            customViewCallback.onCustomViewHidden();
+            customViewCallback = null;
+        }
+        setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED);
+        showSystemBars();
+    }
+
+    private void hideSystemBars() {
+        WindowInsetsControllerCompat controller =
+                WindowCompat.getInsetsController(getWindow(), getWindow().getDecorView());
+        if (controller != null) {
+            controller.hide(WindowInsetsCompat.Type.systemBars());
+            controller.setSystemBarsBehavior(
+                    WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
+            );
+        }
+    }
+
+    private void showSystemBars() {
+        WindowInsetsControllerCompat controller =
+                WindowCompat.getInsetsController(getWindow(), getWindow().getDecorView());
+        if (controller != null) {
+            controller.show(WindowInsetsCompat.Type.systemBars());
+        }
+    }
+
+    @Override
+    protected void onPause() {
+        super.onPause();
+        webView.onPause();
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        webView.onResume();
+    }
+
+    @Override
+    protected void onDestroy() {
+        webView.loadUrl("about:blank");
+        webView.destroy();
+        super.onDestroy();
+    }
+}

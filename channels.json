@@ -1,0 +1,38 @@
+{
+  "script_url": "https://embed.ksdjugfssddeports.com/embed2.js",
+  "base_origin": "https://embed.ksdjugfssddeports.com/",
+  "blocked_domains": [
+    "doubleclick.net",
+    "googlesyndication.com",
+    "popads.net",
+    "popcash.net",
+    "propellerads.com",
+    "adsterra.com",
+    "exoclick.com",
+    "juicyads.com",
+    "tsyndicate.com",
+    "histats.com",
+    "onclickalgo.com"
+  ],
+  "channels": [
+    {
+      "id": "tlnovelas",
+      "name": "TLNovelas",
+      "category": "Entretenimiento",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Tlnovelas_logo_2019.svg/320px-Tlnovelas_logo_2019.svg.png",
+      "servers": [
+        { "label": "Opción 1", "embed_id": "tlnovelas" }
+      ]
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "category": "Deportes",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/320px-ESPN_wordmark.svg.png",
+      "servers": [
+        { "label": "Opción 1", "embed_id": "espn" },
+        { "label": "Opción 2", "embed_id": "espn2" }
+      ]
+    }
+  ]
+}
