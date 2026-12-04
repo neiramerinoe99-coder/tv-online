@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Base y antenas verdes -->
+    <path
+        android:fillColor="#006838"
+        android:pathData="M41,34 C43,29 55,29 57,34 Z" />
+    <path
+        android:strokeColor="#007A43"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M46,32 L36,20" />
+    <path
+        android:fillColor="#00894B"
+        android:pathData="M35,19 m-3.8,0 a3.8,3.8 0 1,0 7.6,0 a3.8,3.8 0 1,0 -7.6,0" />
+    <path
+        android:strokeColor="#007A43"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M52,32 L63,16" />
+    <path
+        android:fillColor="#00894B"
+        android:pathData="M64,15 m-4.2,0 a4.2,4.2 0 1,0 8.4,0 a4.2,4.2 0 1,0 -8.4,0" />
+
+    <!-- Ondas de señal (amarillo, verde, amarillo) -->
+    <path
+        android:strokeColor="#FFC800"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:pathData="M73,28 A12,12 0 0,1 83,39" />
+    <path
+        android:strokeColor="#00A859"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M74,21 A19,19 0 0,1 90,38" />
+    <path
+        android:strokeColor="#FFC800"
+        android:strokeWidth="3.8"
+        android:strokeLineCap="round"
+        android:pathData="M76,14 A26,26 0 0,1 96,36" />
+
+    <!-- Marco de la TV (sin fondo) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#009951"
+        android:strokeWidth="6.5"
+        android:pathData="M24,36 H70 C75,36 79,40 79,45 V68 C79,73 75,77 70,77 H24 C19,77 15,73 15,68 V45 C15,40 19,36 24,36 Z" />
+
+    <!-- Botón Play amarillo -->
+    <path
+        android:fillColor="#FFC800"
+        android:strokeColor="#FFC800"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M40,46 L60,56.5 L40,67 Z" />
+
+    <!-- Arcos inferiores (amarillo y verde) -->
+    <path
+        android:fillColor="#FFC800"
+        android:pathData="M13,71 C7,86 44,94 87,74 C94,70 93,61 84,55 C89,61 87,68 79,72 C44,87 15,82 15,71 Z" />
+    <path
+        android:fillColor="#00894B"
+        android:pathData="M23,88 C45,97 73,90 88,77 C72,86 45,91 23,88 Z" />
+</vector>
