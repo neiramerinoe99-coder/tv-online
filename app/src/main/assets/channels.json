@@ -223,7 +223,7 @@
       "id": "directvsports",
       "name": "DIRECTV SPORTS",
       "category": "Deportes",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/dsports-ar.png",
+      "logo": "https://ui-avatars.com/api/?name=DIRECTV%20SPORTS&background=262626&color=ffffff&size=256&bold=true",
       "servers": [
         {
           "label": "Opción 1",
@@ -235,7 +235,7 @@
       "id": "directvsports2",
       "name": "DIRECTV SPORTS 2",
       "category": "Deportes",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/dsports-ar.png",
+      "logo": "https://ui-avatars.com/api/?name=DIRECTV%20SPORTS%202&background=262626&color=ffffff&size=256&bold=true",
       "servers": [
         {
           "label": "Opción 1",
@@ -247,7 +247,7 @@
       "id": "directvsportsplus",
       "name": "DIRECTV SPORTS PLUS",
       "category": "Deportes",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/dsports-ar.png",
+      "logo": "https://ui-avatars.com/api/?name=DIRECTV%20SPORTS%20PLUS&background=262626&color=ffffff&size=256&bold=true",
       "servers": [
         {
           "label": "Opción 1",
@@ -355,7 +355,7 @@
       "id": "liga1",
       "name": "LIGA 1",
       "category": "Deportes",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/peru/liga-1-max-pe.png",
+      "logo": "https://ui-avatars.com/api/?name=LIGA%201&background=262626&color=ffffff&size=256&bold=true",
       "servers": [
         {
           "label": "Opción 1",
@@ -367,7 +367,7 @@
       "id": "liga1max",
       "name": "LIGA 1 MAX",
       "category": "Deportes",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/peru/liga-1-max-pe.png",
+      "logo": "https://ui-avatars.com/api/?name=LIGA%201%20MAX&background=262626&color=ffffff&size=256&bold=true",
       "servers": [
         {
           "label": "Opción 1",
@@ -391,7 +391,7 @@
       "id": "movistardeportes",
       "name": "MOVISTAR DEPORTES PE",
       "category": "Deportes",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/peru/movistar-deportes-pe.png",
+      "logo": "https://ui-avatars.com/api/?name=MOVISTAR%20DEPORTES%20PE&background=262626&color=ffffff&size=256&bold=true",
       "servers": [
         {
           "label": "Opción 1",
@@ -415,7 +415,7 @@
       "id": "movistarligadecampeones",
       "name": "M. LIGA DE CAMPEONES",
       "category": "Deportes",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/peru/movistar-deportes-pe.png",
+      "logo": "https://ui-avatars.com/api/?name=M.%20LIGA%20DE%20CAMPEONES&background=262626&color=ffffff&size=256&bold=true",
       "servers": [
         {
           "label": "Opción 1",
@@ -439,7 +439,7 @@
       "id": "movistarlaliga",
       "name": "MOVISTAR LA LIGA",
       "category": "Deportes",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/peru/movistar-deportes-pe.png",
+      "logo": "https://ui-avatars.com/api/?name=MOVISTAR%20LA%20LIGA&background=262626&color=ffffff&size=256&bold=true",
       "servers": [
         {
           "label": "Opción 1",
@@ -487,7 +487,7 @@
       "id": "latina",
       "name": "LATINA",
       "category": "Regionales y TV",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/peru/latina-pe.png",
+      "logo": "https://ui-avatars.com/api/?name=LATINA&background=262626&color=ffffff&size=256&bold=true",
       "servers": [
         {
           "label": "Opción 1",
@@ -499,7 +499,7 @@
       "id": "americatv",
       "name": "AMERICA TV",
       "category": "Regionales y TV",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/peru/america-television-pe.png",
+      "logo": "https://ui-avatars.com/api/?name=AMERICA%20TV&background=262626&color=ffffff&size=256&bold=true",
       "servers": [
         {
           "label": "Opción 1",
@@ -523,7 +523,7 @@
       "id": "warnerchannel",
       "name": "WARNER BROS TV",
       "category": "Regionales y TV",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/warner-tv-mx.png",
+      "logo": "https://ui-avatars.com/api/?name=WARNER%20BROS%20TV&background=262626&color=ffffff&size=256&bold=true",
       "servers": [
         {
           "label": "Opción 1",
@@ -547,7 +547,7 @@
       "id": "starchannel",
       "name": "STAR CHANNEL",
       "category": "Regionales y TV",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/star-channel-mx.png",
+      "logo": "https://ui-avatars.com/api/?name=STAR%20CHANNEL&background=262626&color=ffffff&size=256&bold=true",
       "servers": [
         {
           "label": "Opción 1",
@@ -571,7 +571,7 @@
       "id": "cinecanal",
       "name": "CINECANAL",
       "category": "Regionales y TV",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/cinecanal-mx.png",
+      "logo": "https://ui-avatars.com/api/?name=CINECANAL&background=262626&color=ffffff&size=256&bold=true",
       "servers": [
         {
           "label": "Opción 1",
@@ -595,7 +595,7 @@
       "id": "eltrece",
       "name": "EL TRECE",
       "category": "Regionales y TV",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/el-trece-ar.png",
+      "logo": "https://ui-avatars.com/api/?name=EL%20TRECE&background=262626&color=ffffff&size=256&bold=true",
       "servers": [
         {
           "label": "Opción 1",
@@ -619,7 +619,7 @@
       "id": "history",
       "name": "HISTORY",
       "category": "Regionales y TV",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/history-us.png",
+      "logo": "https://ui-avatars.com/api/?name=HISTORY&background=262626&color=ffffff&size=256&bold=true",
       "servers": [
         {
           "label": "Opción 1",
@@ -631,7 +631,7 @@
       "id": "history2",
       "name": "HISTORY 2",
       "category": "Regionales y TV",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/history-us.png",
+      "logo": "https://ui-avatars.com/api/?name=HISTORY%202&background=262626&color=ffffff&size=256&bold=true",
       "servers": [
         {
           "label": "Opción 1",
@@ -643,7 +643,7 @@
       "id": "pasiones",
       "name": "PASIONES",
       "category": "Regionales y TV",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/pasiones-us.png",
+      "logo": "https://ui-avatars.com/api/?name=PASIONES&background=262626&color=ffffff&size=256&bold=true",
       "servers": [
         {
           "label": "Opción 1",
@@ -691,7 +691,7 @@
       "id": "caracol",
       "name": "CARACOL",
       "category": "Regionales y TV",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/colombia/caracol-tv-co.png",
+      "logo": "https://ui-avatars.com/api/?name=CARACOL&background=262626&color=ffffff&size=256&bold=true",
       "servers": [
         {
           "label": "Opción 1",
@@ -703,7 +703,7 @@
       "id": "atv",
       "name": "ATV",
       "category": "Regionales y TV",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/peru/atv-pe.png",
+      "logo": "https://ui-avatars.com/api/?name=ATV&background=262626&color=ffffff&size=256&bold=true",
       "servers": [
         {
           "label": "Opción 1",
@@ -775,7 +775,7 @@
       "id": "axn",
       "name": "AXN",
       "category": "Regionales y TV",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/axn-mx.png",
+      "logo": "https://ui-avatars.com/api/?name=AXN&background=262626&color=ffffff&size=256&bold=true",
       "servers": [
         {
           "label": "Opción 1",
@@ -787,7 +787,7 @@
       "id": "universalchannel",
       "name": "UNIVERSAL TV",
       "category": "Regionales y TV",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/universal-tv-mx.png",
+      "logo": "https://ui-avatars.com/api/?name=UNIVERSAL%20TV&background=262626&color=ffffff&size=256&bold=true",
       "servers": [
         {
           "label": "Opción 1",
@@ -799,7 +799,7 @@
       "id": "studiouniversal",
       "name": "STUDIO UNIVERSAL",
       "category": "Regionales y TV",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/studio-universal-mx.png",
+      "logo": "https://ui-avatars.com/api/?name=STUDIO%20UNIVERSAL&background=262626&color=ffffff&size=256&bold=true",
       "servers": [
         {
           "label": "Opción 1",
@@ -811,7 +811,7 @@
       "id": "multipremier",
       "name": "MULTIPREMIER",
       "category": "Regionales y TV",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/multipremier-mx.png",
+      "logo": "https://ui-avatars.com/api/?name=MULTIPREMIER&background=262626&color=ffffff&size=256&bold=true",
       "servers": [
         {
           "label": "Opción 1",
@@ -871,7 +871,7 @@
       "id": "tooncast",
       "name": "TOONCAST",
       "category": "Regionales y TV",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/tooncast-mx.png",
+      "logo": "https://ui-avatars.com/api/?name=TOONCAST&background=262626&color=ffffff&size=256&bold=true",
       "servers": [
         {
           "label": "Opción 1",
@@ -895,7 +895,7 @@
       "id": "rcn",
       "name": "RCN",
       "category": "Regionales y TV",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/colombia/canal-rcn-co.png",
+      "logo": "https://ui-avatars.com/api/?name=RCN&background=262626&color=ffffff&size=256&bold=true",
       "servers": [
         {
           "label": "Opción 1",
