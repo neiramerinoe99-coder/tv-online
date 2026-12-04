@@ -11,6 +11,8 @@ import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.bumptech.glide.Glide;
+import com.bumptech.glide.load.model.GlideUrl;
+import com.bumptech.glide.load.model.LazyHeaders;
 import com.tvonline.app.R;
 import com.tvonline.app.data.PrefsManager;
 import com.tvonline.app.model.Channel;
@@ -19,6 +21,9 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class ChannelAdapter extends RecyclerView.Adapter<ChannelAdapter.ViewHolder> {
+
+    private static final String IMAGE_UA =
+            "Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36";
 
     public interface OnChannelActionListener {
         void onChannelClick(Channel channel);
@@ -54,11 +59,20 @@ public class ChannelAdapter extends RecyclerView.Adapter<ChannelAdapter.ViewHold
         holder.tvName.setText(channel.name);
         holder.tvCategory.setText(channel.category);
 
-        Glide.with(holder.ivLogo.getContext())
-                .load(channel.logo)
-                .placeholder(android.R.drawable.ic_menu_gallery)
-                .error(android.R.drawable.ic_menu_gallery)
-                .into(holder.ivLogo);
+        if (channel.logo != null && !channel.logo.trim().isEmpty()) {
+            GlideUrl glideUrl = new GlideUrl(
+                    channel.logo.trim(),
+                    new LazyHeaders.Builder().addHeader("User-Agent", IMAGE_UA).build()
+            );
+            Glide.with(holder.ivLogo.getContext())
+                    .load(glideUrl)
+                    .fitCenter()
+                    .placeholder(android.R.drawable.ic_menu_gallery)
+                    .error(android.R.drawable.ic_menu_gallery)
+                    .into(holder.ivLogo);
+        } else {
+            holder.ivLogo.setImageResource(android.R.drawable.ic_menu_gallery);
+        }
 
         boolean isFav = prefs.isFavorite(channel.id);
         holder.btnFavorite.setImageResource(

@@ -16,22 +16,171 @@
   ],
   "channels": [
     {
+      "id": "espn",
+      "name": "ESPN",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/espn-us.png",
+      "servers": [
+        { "label": "ESPN 1", "embed_id": "espn" },
+        { "label": "ESPN 2", "embed_id": "espn2" },
+        { "label": "ESPN 3", "embed_id": "espn3" }
+      ]
+    },
+    {
+      "id": "foxsports",
+      "name": "Fox Sports",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fox-sports-1-us.png",
+      "servers": [
+        { "label": "Fox Sports 1", "embed_id": "foxsports" },
+        { "label": "Fox Sports 2", "embed_id": "foxsports2" },
+        { "label": "Fox Sports 3", "embed_id": "foxsports3" }
+      ]
+    },
+    {
+      "id": "tycsports",
+      "name": "TyC Sports",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tyc-sports-ar.png",
+      "servers": [
+        { "label": "Opción 1", "embed_id": "tycsports" }
+      ]
+    },
+    {
+      "id": "dsports",
+      "name": "DSports",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/dsports-ar.png",
+      "servers": [
+        { "label": "DSports 1", "embed_id": "directvsports" },
+        { "label": "DSports 2", "embed_id": "directvsports2" }
+      ]
+    },
+    {
+      "id": "tntsports",
+      "name": "TNT Sports",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tnt-sports-ar.png",
+      "servers": [
+        { "label": "Opción 1", "embed_id": "tntsports" }
+      ]
+    },
+    {
+      "id": "golperu",
+      "name": "GolPerú",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/peru/gol-peru-pe.png",
+      "servers": [
+        { "label": "Opción 1", "embed_id": "golperu" }
+      ]
+    },
+    {
+      "id": "tnt",
+      "name": "TNT",
+      "category": "Películas",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tnt-us.png",
+      "servers": [
+        { "label": "Opción 1", "embed_id": "tnt" }
+      ]
+    },
+    {
+      "id": "hbo",
+      "name": "HBO",
+      "category": "Películas",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hbo-us.png",
+      "servers": [
+        { "label": "HBO", "embed_id": "hbo" },
+        { "label": "HBO 2", "embed_id": "hbo2" }
+      ]
+    },
+    {
+      "id": "cinecanal",
+      "name": "Cinecanal",
+      "category": "Películas",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/cinecanal-mx.png",
+      "servers": [
+        { "label": "Opción 1", "embed_id": "cinecanal" }
+      ]
+    },
+    {
+      "id": "space",
+      "name": "Space",
+      "category": "Películas",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/space-ar.png",
+      "servers": [
+        { "label": "Opción 1", "embed_id": "space" }
+      ]
+    },
+    {
+      "id": "fx",
+      "name": "FX",
+      "category": "Entretenimiento",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fx-us.png",
+      "servers": [
+        { "label": "Opción 1", "embed_id": "fx" }
+      ]
+    },
+    {
       "id": "tlnovelas",
       "name": "TLNovelas",
       "category": "Entretenimiento",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Tlnovelas_logo_2019.svg/320px-Tlnovelas_logo_2019.svg.png",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/tlnovelas-mx.png",
       "servers": [
         { "label": "Opción 1", "embed_id": "tlnovelas" }
       ]
     },
     {
-      "id": "espn",
-      "name": "ESPN",
-      "category": "Deportes",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/320px-ESPN_wordmark.svg.png",
+      "id": "lasestrellas",
+      "name": "Las Estrellas",
+      "category": "Entretenimiento",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/las-estrellas-mx.png",
       "servers": [
-        { "label": "Opción 1", "embed_id": "espn" },
-        { "label": "Opción 2", "embed_id": "espn2" }
+        { "label": "Opción 1", "embed_id": "lasestrellas" }
+      ]
+    },
+    {
+      "id": "discovery",
+      "name": "Discovery",
+      "category": "Documentales",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/discovery-channel-icon-us.png",
+      "servers": [
+        { "label": "Opción 1", "embed_id": "discovery" }
+      ]
+    },
+    {
+      "id": "history",
+      "name": "History",
+      "category": "Documentales",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/history-us.png",
+      "servers": [
+        { "label": "Opción 1", "embed_id": "history" }
+      ]
+    },
+    {
+      "id": "cartoonnetwork",
+      "name": "Cartoon Network",
+      "category": "Infantiles",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cartoon-network-us.png",
+      "servers": [
+        { "label": "Opción 1", "embed_id": "cartoonnetwork" }
+      ]
+    },
+    {
+      "id": "cnnespanol",
+      "name": "CNN en Español",
+      "category": "Noticias",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cnn-en-espanol-us.png",
+      "servers": [
+        { "label": "Opción 1", "embed_id": "cnnespanol" }
+      ]
+    },
+    {
+      "id": "canaln",
+      "name": "Canal N",
+      "category": "Noticias",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/peru/canal-n-pe.png",
+      "servers": [
+        { "label": "Opción 1", "embed_id": "canaln" }
       ]
     }
   ]
