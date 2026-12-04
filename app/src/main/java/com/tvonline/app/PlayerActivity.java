@@ -6,6 +6,7 @@ import android.os.Bundle;
 import android.os.Message;
 import android.view.View;
 import android.view.WindowManager;
+import android.webkit.CookieManager;
 import android.webkit.WebChromeClient;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
@@ -30,6 +31,9 @@ import com.tvonline.app.player.TvWebViewClient;
 import java.util.ArrayList;
 
 public class PlayerActivity extends AppCompatActivity {
+
+    private static final String CHROME_UA =
+            "Mozilla/5.0 (Linux; Android 13; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36";
 
     private WebView webView;
     private ProgressBar progressBar;
@@ -99,12 +103,18 @@ public class PlayerActivity extends AppCompatActivity {
         WebSettings settings = webView.getSettings();
         settings.setJavaScriptEnabled(true);
         settings.setDomStorageEnabled(true);
+        settings.setDatabaseEnabled(true);
+        settings.setUserAgentString(CHROME_UA);
         settings.setMediaPlaybackRequiresUserGesture(false);
         settings.setJavaScriptCanOpenWindowsAutomatically(false);
         settings.setSupportMultipleWindows(true);
         settings.setUseWideViewPort(true);
         settings.setLoadWithOverviewMode(true);
         settings.setMixedContentMode(WebSettings.MIXED_CONTENT_ALWAYS_ALLOW);
+
+        CookieManager cookieManager = CookieManager.getInstance();
+        cookieManager.setAcceptCookie(true);
+        cookieManager.setAcceptThirdPartyCookies(webView, true);
 
         AdBlocker adBlocker = new AdBlocker(blockedDomains);
         webView.setWebViewClient(new TvWebViewClient(
@@ -116,7 +126,6 @@ public class PlayerActivity extends AppCompatActivity {
         webView.setWebChromeClient(new WebChromeClient() {
             @Override
             public boolean onCreateWindow(WebView view, boolean isDialog, boolean isUserGesture, Message resultMsg) {
-                // Bloquea cualquier intento de abrir ventanas emergentes (popups)
                 return false;
             }
 
@@ -169,7 +178,7 @@ public class PlayerActivity extends AppCompatActivity {
                 + "html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #000; overflow: hidden; }"
                 + "iframe { width: 100% !important; height: 100% !important; border: none !important; }"
                 + "</style></head><body>"
-                + "<script type=\"text/javascript\">id='" + safeId + "';</script>"
+                + "<script type=\"text/javascript\">width='100%'; height='100%'; id='" + safeId + "';</script>"
                 + "<script type=\"text/javascript\" src=\"" + scriptUrl + "\"></script>"
                 + "</body></html>";
 
