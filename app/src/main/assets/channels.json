@@ -16,171 +16,927 @@
   ],
   "channels": [
     {
-      "id": "espn",
-      "name": "ESPN",
+      "id": "espnpremium",
+      "name": "ESPN PREMIUM LAT",
       "category": "Deportes",
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/espn-us.png",
       "servers": [
-        { "label": "ESPN 1", "embed_id": "espn" },
-        { "label": "ESPN 2", "embed_id": "espn2" },
-        { "label": "ESPN 3", "embed_id": "espn3" }
+        {
+          "label": "Opción 1",
+          "embed_id": "espnpremium"
+        }
+      ]
+    },
+    {
+      "id": "espnpremiumargentina",
+      "name": "ESPN PREMIUM ARGENTINA",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/espn-us.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "espnpremiumargentina"
+        }
       ]
     },
     {
       "id": "foxsports",
-      "name": "Fox Sports",
+      "name": "FOX SPORTS",
       "category": "Deportes",
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fox-sports-1-us.png",
       "servers": [
-        { "label": "Fox Sports 1", "embed_id": "foxsports" },
-        { "label": "Fox Sports 2", "embed_id": "foxsports2" },
-        { "label": "Fox Sports 3", "embed_id": "foxsports3" }
+        {
+          "label": "Opción 1",
+          "embed_id": "foxsports"
+        }
       ]
     },
     {
-      "id": "tycsports",
-      "name": "TyC Sports",
+      "id": "foxsports2",
+      "name": "FOX SPORTS 2",
       "category": "Deportes",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tyc-sports-ar.png",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fox-sports-1-us.png",
       "servers": [
-        { "label": "Opción 1", "embed_id": "tycsports" }
+        {
+          "label": "Opción 1",
+          "embed_id": "foxsports2"
+        }
       ]
     },
     {
-      "id": "dsports",
-      "name": "DSports",
+      "id": "foxsports3",
+      "name": "FOX SPORTS 3",
       "category": "Deportes",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/dsports-ar.png",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fox-sports-1-us.png",
       "servers": [
-        { "label": "DSports 1", "embed_id": "directvsports" },
-        { "label": "DSports 2", "embed_id": "directvsports2" }
+        {
+          "label": "Opción 1",
+          "embed_id": "foxsports3"
+        }
       ]
     },
     {
       "id": "tntsports",
-      "name": "TNT Sports",
+      "name": "TNT SPORTS",
       "category": "Deportes",
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tnt-sports-ar.png",
       "servers": [
-        { "label": "Opción 1", "embed_id": "tntsports" }
+        {
+          "label": "Opción 1",
+          "embed_id": "tntsports"
+        }
       ]
     },
     {
-      "id": "golperu",
-      "name": "GolPerú",
+      "id": "tudn",
+      "name": "TUDN",
       "category": "Deportes",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/peru/gol-peru-pe.png",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/tudn-mx.png",
       "servers": [
-        { "label": "Opción 1", "embed_id": "golperu" }
+        {
+          "label": "Opción 1",
+          "embed_id": "tudn"
+        }
+      ]
+    },
+    {
+      "id": "tycsports",
+      "name": "TYC SPORTS",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tyc-sports-ar.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "tycsports"
+        }
+      ]
+    },
+    {
+      "id": "espn",
+      "name": "ESPN LAT",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/espn-us.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "espn"
+        }
+      ]
+    },
+    {
+      "id": "espnar",
+      "name": "ESPN ARGENTINA",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/espn-us.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "espnar"
+        }
+      ]
+    },
+    {
+      "id": "espncol",
+      "name": "ESPN COLOMBIA",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/espn-us.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "espncol"
+        }
+      ]
+    },
+    {
+      "id": "espn2",
+      "name": "ESPN 2",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/espn-us.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "espn2"
+        }
+      ]
+    },
+    {
+      "id": "espn3",
+      "name": "ESPN 3",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/espn-us.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "espn3"
+        }
+      ]
+    },
+    {
+      "id": "espn4",
+      "name": "ESPN 4",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/espn-us.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "espn4"
+        }
+      ]
+    },
+    {
+      "id": "espn5",
+      "name": "ESPN 5",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/espn-us.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "espn5"
+        }
+      ]
+    },
+    {
+      "id": "espn6",
+      "name": "ESPN 6",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/espn-us.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "espn6"
+        }
+      ]
+    },
+    {
+      "id": "espn7",
+      "name": "ESPN 7",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/espn-us.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "espn7"
+        }
+      ]
+    },
+    {
+      "id": "directvsports",
+      "name": "DIRECTV SPORTS",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/dsports-ar.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "directvsports"
+        }
+      ]
+    },
+    {
+      "id": "directvsports2",
+      "name": "DIRECTV SPORTS 2",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/dsports-ar.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "directvsports2"
+        }
+      ]
+    },
+    {
+      "id": "directvsportsplus",
+      "name": "DIRECTV SPORTS PLUS",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/dsports-ar.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "directvsportsplus"
+        }
+      ]
+    },
+    {
+      "id": "foxsportsmexico",
+      "name": "FOX SPORTS MX",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fox-sports-1-us.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "foxsportsmexico"
+        }
+      ]
+    },
+    {
+      "id": "foxsports2mexico",
+      "name": "FOX SPORTS 2 MX",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fox-sports-1-us.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "foxsports2mexico"
+        }
+      ]
+    },
+    {
+      "id": "foxsports3mexico",
+      "name": "FOX SPORTS 3 MX",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fox-sports-1-us.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "foxsports3mexico"
+        }
+      ]
+    },
+    {
+      "id": "espnmexico",
+      "name": "ESPN MX",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/espn-us.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "espnmexico"
+        }
+      ]
+    },
+    {
+      "id": "espn2mexico",
+      "name": "ESPN 2 MX",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/espn-us.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "espn2mexico"
+        }
+      ]
+    },
+    {
+      "id": "espn3mexico",
+      "name": "ESPN 3 MX",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/espn-us.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "espn3mexico"
+        }
+      ]
+    },
+    {
+      "id": "espn4mexico",
+      "name": "ESPN 4 MX",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/espn-us.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "espn4mexico"
+        }
+      ]
+    },
+    {
+      "id": "espn5mexico",
+      "name": "ESPN 5 MX",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/espn-us.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "espn5mexico"
+        }
+      ]
+    },
+    {
+      "id": "liga1",
+      "name": "LIGA 1",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/peru/liga-1-max-pe.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "liga1"
+        }
+      ]
+    },
+    {
+      "id": "liga1max",
+      "name": "LIGA 1 MAX",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/peru/liga-1-max-pe.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "liga1max"
+        }
+      ]
+    },
+    {
+      "id": "foxsportspremium",
+      "name": "FOX SPORTS PREMIUM",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fox-sports-1-us.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "foxsportspremium"
+        }
+      ]
+    },
+    {
+      "id": "movistardeportes",
+      "name": "MOVISTAR DEPORTES PE",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/peru/movistar-deportes-pe.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "movistardeportes"
+        }
+      ]
+    },
+    {
+      "id": "daznf1",
+      "name": "DAZN F1",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/dazn-1-es.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "daznf1"
+        }
+      ]
+    },
+    {
+      "id": "movistarligadecampeones",
+      "name": "M. LIGA DE CAMPEONES",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/peru/movistar-deportes-pe.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "movistarligadecampeones"
+        }
+      ]
+    },
+    {
+      "id": "beinsportsxtra",
+      "name": "BEIN SPORTS XTRA",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/bein-sports-us.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "beinsportsxtra"
+        }
+      ]
+    },
+    {
+      "id": "movistarlaliga",
+      "name": "MOVISTAR LA LIGA",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/peru/movistar-deportes-pe.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "movistarlaliga"
+        }
+      ]
+    },
+    {
+      "id": "aztecadeportes",
+      "name": "AZTECA DEPORTES",
+      "category": "Deportes",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/azteca-uno-mx.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "aztecadeportes"
+        }
+      ]
+    },
+    {
+      "id": "azteca7",
+      "name": "AZTECA 7",
+      "category": "Regionales y TV",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/azteca-uno-mx.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "azteca7"
+        }
+      ]
+    },
+    {
+      "id": "canal5",
+      "name": "CANAL 5",
+      "category": "Regionales y TV",
+      "logo": "",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "canal5"
+        }
+      ]
+    },
+    {
+      "id": "latina",
+      "name": "LATINA",
+      "category": "Regionales y TV",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/peru/latina-pe.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "latina"
+        }
+      ]
+    },
+    {
+      "id": "americatv",
+      "name": "AMERICA TV",
+      "category": "Regionales y TV",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/peru/america-television-pe.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "americatv"
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "name": "SPACE",
+      "category": "Regionales y TV",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/space-ar.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "space"
+        }
+      ]
+    },
+    {
+      "id": "warnerchannel",
+      "name": "WARNER BROS TV",
+      "category": "Regionales y TV",
+      "logo": "",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "warnerchannel"
+        }
       ]
     },
     {
       "id": "tnt",
       "name": "TNT",
-      "category": "Películas",
+      "category": "Regionales y TV",
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tnt-us.png",
       "servers": [
-        { "label": "Opción 1", "embed_id": "tnt" }
+        {
+          "label": "Opción 1",
+          "embed_id": "tnt"
+        }
       ]
     },
     {
-      "id": "hbo",
-      "name": "HBO",
-      "category": "Películas",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/hbo-us.png",
+      "id": "starchannel",
+      "name": "STAR CHANNEL",
+      "category": "Regionales y TV",
+      "logo": "",
       "servers": [
-        { "label": "HBO", "embed_id": "hbo" },
-        { "label": "HBO 2", "embed_id": "hbo2" }
+        {
+          "label": "Opción 1",
+          "embed_id": "starchannel"
+        }
+      ]
+    },
+    {
+      "id": "cinemax",
+      "name": "CINEMAX",
+      "category": "Regionales y TV",
+      "logo": "",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "cinemax"
+        }
       ]
     },
     {
       "id": "cinecanal",
-      "name": "Cinecanal",
-      "category": "Películas",
+      "name": "CINECANAL",
+      "category": "Regionales y TV",
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/cinecanal-mx.png",
       "servers": [
-        { "label": "Opción 1", "embed_id": "cinecanal" }
+        {
+          "label": "Opción 1",
+          "embed_id": "cinecanal"
+        }
       ]
     },
     {
-      "id": "space",
-      "name": "Space",
-      "category": "Películas",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/space-ar.png",
+      "id": "telefe",
+      "name": "TELEFE",
+      "category": "Regionales y TV",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/telefe-ar.png",
       "servers": [
-        { "label": "Opción 1", "embed_id": "space" }
+        {
+          "label": "Opción 1",
+          "embed_id": "telefe"
+        }
+      ]
+    },
+    {
+      "id": "eltrece",
+      "name": "EL TRECE",
+      "category": "Regionales y TV",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/el-trece-ar.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "eltrece"
+        }
+      ]
+    },
+    {
+      "id": "telemundo51",
+      "name": "TELEMUNDO MIAMI",
+      "category": "Regionales y TV",
+      "logo": "",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "telemundo51"
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "name": "HISTORY",
+      "category": "Regionales y TV",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/history-us.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "history"
+        }
+      ]
+    },
+    {
+      "id": "history2",
+      "name": "HISTORY 2",
+      "category": "Regionales y TV",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/history-us.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "history2"
+        }
+      ]
+    },
+    {
+      "id": "pasiones",
+      "name": "PASIONES",
+      "category": "Regionales y TV",
+      "logo": "",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "pasiones"
+        }
+      ]
+    },
+    {
+      "id": "aztecauno",
+      "name": "AZTECA UNO",
+      "category": "Regionales y TV",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/azteca-uno-mx.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "aztecauno"
+        }
+      ]
+    },
+    {
+      "id": "tlnovelas",
+      "name": "TLNOVELAS",
+      "category": "Regionales y TV",
+      "logo": "",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "tlnovelas"
+        }
+      ]
+    },
+    {
+      "id": "lasestrellas",
+      "name": "LAS ESTRELLAS",
+      "category": "Regionales y TV",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/las-estrellas-mx.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "lasestrellas"
+        }
+      ]
+    },
+    {
+      "id": "caracol",
+      "name": "CARACOL",
+      "category": "Regionales y TV",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/colombia/caracol-tv-co.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "caracol"
+        }
+      ]
+    },
+    {
+      "id": "atv",
+      "name": "ATV",
+      "category": "Regionales y TV",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/peru/atv-pe.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "atv"
+        }
+      ]
+    },
+    {
+      "id": "univision",
+      "name": "UNIVISION",
+      "category": "Regionales y TV",
+      "logo": "",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "univision"
+        }
       ]
     },
     {
       "id": "fx",
       "name": "FX",
-      "category": "Entretenimiento",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fx-us.png",
+      "category": "Regionales y TV",
+      "logo": "",
       "servers": [
-        { "label": "Opción 1", "embed_id": "fx" }
+        {
+          "label": "Opción 1",
+          "embed_id": "fx"
+        }
       ]
     },
     {
-      "id": "tlnovelas",
-      "name": "TLNovelas",
-      "category": "Entretenimiento",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/tlnovelas-mx.png",
+      "id": "goldenplus",
+      "name": "GOLDEN PLUS",
+      "category": "Deportes",
+      "logo": "",
       "servers": [
-        { "label": "Opción 1", "embed_id": "tlnovelas" }
+        {
+          "label": "Opción 1",
+          "embed_id": "goldenplus"
+        }
       ]
     },
     {
-      "id": "lasestrellas",
-      "name": "Las Estrellas",
-      "category": "Entretenimiento",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/las-estrellas-mx.png",
+      "id": "goldenedge",
+      "name": "GOLDEN EDGE",
+      "category": "Deportes",
+      "logo": "",
       "servers": [
-        { "label": "Opción 1", "embed_id": "lasestrellas" }
+        {
+          "label": "Opción 1",
+          "embed_id": "goldenedge"
+        }
       ]
     },
     {
-      "id": "discovery",
-      "name": "Discovery",
-      "category": "Documentales",
+      "id": "tntseries",
+      "name": "TNT SERIES",
+      "category": "Regionales y TV",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tnt-us.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "tntseries"
+        }
+      ]
+    },
+    {
+      "id": "axn",
+      "name": "AXN",
+      "category": "Regionales y TV",
+      "logo": "",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "axn"
+        }
+      ]
+    },
+    {
+      "id": "universalchannel",
+      "name": "UNIVERSAL TV",
+      "category": "Regionales y TV",
+      "logo": "",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "universalchannel"
+        }
+      ]
+    },
+    {
+      "id": "studiouniversal",
+      "name": "STUDIO UNIVERSAL",
+      "category": "Regionales y TV",
+      "logo": "",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "studiouniversal"
+        }
+      ]
+    },
+    {
+      "id": "multipremier",
+      "name": "MULTIPREMIER",
+      "category": "Regionales y TV",
+      "logo": "",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "multipremier"
+        }
+      ]
+    },
+    {
+      "id": "amc",
+      "name": "AMC",
+      "category": "Regionales y TV",
+      "logo": "",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "amc"
+        }
+      ]
+    },
+    {
+      "id": "natgeo",
+      "name": "NAT GEO",
+      "category": "Regionales y TV",
+      "logo": "",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "natgeo"
+        }
+      ]
+    },
+    {
+      "id": "discoverychannel",
+      "name": "DISCOVERY CHANNEL",
+      "category": "Regionales y TV",
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/discovery-channel-icon-us.png",
       "servers": [
-        { "label": "Opción 1", "embed_id": "discovery" }
-      ]
-    },
-    {
-      "id": "history",
-      "name": "History",
-      "category": "Documentales",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/history-us.png",
-      "servers": [
-        { "label": "Opción 1", "embed_id": "history" }
+        {
+          "label": "Opción 1",
+          "embed_id": "discoverychannel"
+        }
       ]
     },
     {
       "id": "cartoonnetwork",
-      "name": "Cartoon Network",
-      "category": "Infantiles",
+      "name": "CARTOON NETWORK",
+      "category": "Regionales y TV",
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cartoon-network-us.png",
       "servers": [
-        { "label": "Opción 1", "embed_id": "cartoonnetwork" }
+        {
+          "label": "Opción 1",
+          "embed_id": "cartoonnetwork"
+        }
       ]
     },
     {
-      "id": "cnnespanol",
-      "name": "CNN en Español",
-      "category": "Noticias",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cnn-en-espanol-us.png",
+      "id": "tooncast",
+      "name": "TOONCAST",
+      "category": "Regionales y TV",
+      "logo": "",
       "servers": [
-        { "label": "Opción 1", "embed_id": "cnnespanol" }
+        {
+          "label": "Opción 1",
+          "embed_id": "tooncast"
+        }
       ]
     },
     {
-      "id": "canaln",
-      "name": "Canal N",
-      "category": "Noticias",
-      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/peru/canal-n-pe.png",
+      "id": "telemundopuertorico",
+      "name": "TELEMUNDO PUERTO RICO",
+      "category": "Regionales y TV",
+      "logo": "",
       "servers": [
-        { "label": "Opción 1", "embed_id": "canaln" }
+        {
+          "label": "Opción 1",
+          "embed_id": "telemundopuertorico"
+        }
+      ]
+    },
+    {
+      "id": "rcn",
+      "name": "RCN",
+      "category": "Regionales y TV",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/colombia/canal-rcn-co.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "rcn"
+        }
+      ]
+    },
+    {
+      "id": "antena3",
+      "name": "ANTENA 3",
+      "category": "Regionales y TV",
+      "logo": "",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "antena3"
+        }
+      ]
+    },
+    {
+      "id": "disneychannel",
+      "name": "DISNEY CHANNEL",
+      "category": "Regionales y TV",
+      "logo": "",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "disneychannel"
+        }
+      ]
+    },
+    {
+      "id": "tntnovelas",
+      "name": "TNT NOVELAS",
+      "category": "Regionales y TV",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tnt-us.png",
+      "servers": [
+        {
+          "label": "Opción 1",
+          "embed_id": "tntnovelas"
+        }
       ]
     }
   ]
