@@ -1,5 +1,6 @@
 import json
 import re
+import urllib.parse
 import urllib.request
 
 URL = "https://embed.ksdjugfssddeports.com"
@@ -39,6 +40,28 @@ LOGO_MAP = {
     "discovery": BASE_LOGO + "united-states/discovery-channel-icon-us.png",
     "history": BASE_LOGO + "united-states/history-us.png",
     "cartoon": BASE_LOGO + "united-states/cartoon-network-us.png",
+    # Nuevos logos agregados
+    "canal5": BASE_LOGO + "mexico/canal-5-mx.png",
+    "warner": BASE_LOGO + "mexico/warner-tv-mx.png",
+    "starchannel": BASE_LOGO + "mexico/star-channel-mx.png",
+    "cinemax": BASE_LOGO + "united-states/cinemax-us.png",
+    "telemundo": BASE_LOGO + "united-states/telemundo-us.png",
+    "pasiones": BASE_LOGO + "united-states/pasiones-us.png",
+    "tlnovelas": BASE_LOGO + "mexico/tlnovelas-mx.png",
+    "univision": BASE_LOGO + "united-states/univision-us.png",
+    "fx": BASE_LOGO + "united-states/fx-us.png",
+    "goldenplus": BASE_LOGO + "mexico/golden-plus-mx.png",
+    "goldenedge": BASE_LOGO + "mexico/golden-edge-mx.png",
+    "golden": BASE_LOGO + "mexico/golden-mx.png",
+    "axn": BASE_LOGO + "mexico/axn-mx.png",
+    "studiouniversal": BASE_LOGO + "mexico/studio-universal-mx.png",
+    "universal": BASE_LOGO + "mexico/universal-tv-mx.png",
+    "multipremier": BASE_LOGO + "mexico/multipremier-mx.png",
+    "amc": BASE_LOGO + "united-states/amc-us.png",
+    "natgeo": BASE_LOGO + "united-states/national-geographic-us.png",
+    "tooncast": BASE_LOGO + "mexico/tooncast-mx.png",
+    "antena3": BASE_LOGO + "spain/antena-3-es.png",
+    "disney": BASE_LOGO + "united-states/disney-channel-us.png",
 }
 
 SPORTS_KEYWORDS = (
@@ -75,6 +98,10 @@ for name, embed_id in matches:
             logo = logo_url
             break
 
+    if not logo:
+        encoded = urllib.parse.quote(clean_name)
+        logo = f"https://ui-avatars.com/api/?name={encoded}&background=262626&color=ffffff&size=256&bold=true"
+
     channels.append({
         "id": embed_id,
         "name": clean_name,
@@ -107,4 +134,4 @@ config = {
 with open("channels.json", "w", encoding="utf-8") as f:
     json.dump(config, f, ensure_ascii=False, indent=2)
 
-print(f"Listo: {len(channels)} canales extraídos en channels.json")
+print(f"Listo: {len(channels)} canales actualizados con logo en channels.json")

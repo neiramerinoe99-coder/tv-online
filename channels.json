@@ -475,7 +475,7 @@
       "id": "canal5",
       "name": "CANAL 5",
       "category": "Regionales y TV",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/canal-5-mx.png",
       "servers": [
         {
           "label": "Opción 1",
@@ -523,7 +523,7 @@
       "id": "warnerchannel",
       "name": "WARNER BROS TV",
       "category": "Regionales y TV",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/warner-tv-mx.png",
       "servers": [
         {
           "label": "Opción 1",
@@ -547,7 +547,7 @@
       "id": "starchannel",
       "name": "STAR CHANNEL",
       "category": "Regionales y TV",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/star-channel-mx.png",
       "servers": [
         {
           "label": "Opción 1",
@@ -559,7 +559,7 @@
       "id": "cinemax",
       "name": "CINEMAX",
       "category": "Regionales y TV",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cinemax-us.png",
       "servers": [
         {
           "label": "Opción 1",
@@ -607,7 +607,7 @@
       "id": "telemundo51",
       "name": "TELEMUNDO MIAMI",
       "category": "Regionales y TV",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/telemundo-us.png",
       "servers": [
         {
           "label": "Opción 1",
@@ -643,7 +643,7 @@
       "id": "pasiones",
       "name": "PASIONES",
       "category": "Regionales y TV",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/pasiones-us.png",
       "servers": [
         {
           "label": "Opción 1",
@@ -667,7 +667,7 @@
       "id": "tlnovelas",
       "name": "TLNOVELAS",
       "category": "Regionales y TV",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/tlnovelas-mx.png",
       "servers": [
         {
           "label": "Opción 1",
@@ -715,7 +715,7 @@
       "id": "univision",
       "name": "UNIVISION",
       "category": "Regionales y TV",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/univision-us.png",
       "servers": [
         {
           "label": "Opción 1",
@@ -727,7 +727,7 @@
       "id": "fx",
       "name": "FX",
       "category": "Regionales y TV",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/fx-us.png",
       "servers": [
         {
           "label": "Opción 1",
@@ -739,7 +739,7 @@
       "id": "goldenplus",
       "name": "GOLDEN PLUS",
       "category": "Deportes",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/golden-plus-mx.png",
       "servers": [
         {
           "label": "Opción 1",
@@ -751,7 +751,7 @@
       "id": "goldenedge",
       "name": "GOLDEN EDGE",
       "category": "Deportes",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/golden-edge-mx.png",
       "servers": [
         {
           "label": "Opción 1",
@@ -775,7 +775,7 @@
       "id": "axn",
       "name": "AXN",
       "category": "Regionales y TV",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/axn-mx.png",
       "servers": [
         {
           "label": "Opción 1",
@@ -787,7 +787,7 @@
       "id": "universalchannel",
       "name": "UNIVERSAL TV",
       "category": "Regionales y TV",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/universal-tv-mx.png",
       "servers": [
         {
           "label": "Opción 1",
@@ -799,7 +799,7 @@
       "id": "studiouniversal",
       "name": "STUDIO UNIVERSAL",
       "category": "Regionales y TV",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/studio-universal-mx.png",
       "servers": [
         {
           "label": "Opción 1",
@@ -811,7 +811,7 @@
       "id": "multipremier",
       "name": "MULTIPREMIER",
       "category": "Regionales y TV",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/multipremier-mx.png",
       "servers": [
         {
           "label": "Opción 1",
@@ -823,7 +823,7 @@
       "id": "amc",
       "name": "AMC",
       "category": "Regionales y TV",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/amc-us.png",
       "servers": [
         {
           "label": "Opción 1",
@@ -835,7 +835,7 @@
       "id": "natgeo",
       "name": "NAT GEO",
       "category": "Regionales y TV",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/national-geographic-us.png",
       "servers": [
         {
           "label": "Opción 1",
@@ -871,7 +871,7 @@
       "id": "tooncast",
       "name": "TOONCAST",
       "category": "Regionales y TV",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/tooncast-mx.png",
       "servers": [
         {
           "label": "Opción 1",
@@ -883,7 +883,7 @@
       "id": "telemundopuertorico",
       "name": "TELEMUNDO PUERTO RICO",
       "category": "Regionales y TV",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/telemundo-us.png",
       "servers": [
         {
           "label": "Opción 1",
@@ -907,7 +907,7 @@
       "id": "antena3",
       "name": "ANTENA 3",
       "category": "Regionales y TV",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/antena-3-es.png",
       "servers": [
         {
           "label": "Opción 1",
@@ -919,7 +919,7 @@
       "id": "disneychannel",
       "name": "DISNEY CHANNEL",
       "category": "Regionales y TV",
-      "logo": "",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/disney-channel-us.png",
       "servers": [
         {
           "label": "Opción 1",
