@@ -21,7 +21,6 @@ import java.util.concurrent.Executors;
 
 public class ChannelRepository {
 
-    // REEMPLAZA ESTA URL con la URL Raw de tu channels.json en GitHub
     public static final String REMOTE_JSON_URL =
             "https://raw.githubusercontent.com/neiramerinoe99-coder/tv-online/main/channels.json";
 
@@ -41,27 +40,27 @@ public class ChannelRepository {
 
     public void loadConfig(Callback callback) {
         executor.execute(() -> {
-            String json = fetchRemoteJson();
-            boolean fromRemote = false;
+            // 1. Pintado instantáneo desde caché o assets locales
+            String localJson = prefs.getCachedJson();
+            if (localJson == null || localJson.isEmpty()) {
+                localJson = loadAssetJson();
+            }
+            AppConfig localConfig = parseConfig(localJson);
+            mainHandler.post(() -> callback.onResult(localConfig, false));
 
-            if (json != null) {
-                prefs.saveCachedJson(json);
-                fromRemote = true;
-            } else {
-                json = prefs.getCachedJson();
-                if (json == null) {
-                    json = loadAssetJson();
+            // 2. Descarga remota en segundo plano desde GitHub
+            String remoteJson = fetchRemoteJson();
+            if (remoteJson != null && !remoteJson.isEmpty()) {
+                AppConfig remoteConfig = parseConfig(remoteJson);
+                if (!remoteConfig.channels.isEmpty()) {
+                    prefs.saveCachedJson(remoteJson);
+                    mainHandler.post(() -> callback.onResult(remoteConfig, true));
                 }
             }
-
-            AppConfig config = parseConfig(json);
-            boolean finalFromRemote = fromRemote;
-            mainHandler.post(() -> callback.onResult(config, finalFromRemote));
         });
     }
 
     private String fetchRemoteJson() {
-        if (REMOTE_JSON_URL.contains("neiramerinoe99-coder")) return null;
         HttpURLConnection conn = null;
         try {
             URL url = new URL(REMOTE_JSON_URL + "?t=" + System.currentTimeMillis());
