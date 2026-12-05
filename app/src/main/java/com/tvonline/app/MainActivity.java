@@ -60,7 +60,8 @@ public class MainActivity extends AppCompatActivity {
 
     private SwipeRefreshLayout swipeRefresh;
     private ScrollView viewHome;
-    private LinearLayout viewChannels, viewSettings, bannerLastChannel;
+    private LinearLayout viewChannels, bannerLastChannel;
+    private View viewSettings;
     private EditText etSearch;
     private ChipGroup chipGroupCategories;
     private TextView tvLastChannel, tvSyncStatus;
