@@ -21,12 +21,17 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
 import androidx.core.view.WindowInsetsControllerCompat;
+import androidx.recyclerview.widget.GridLayoutManager;
+import androidx.recyclerview.widget.RecyclerView;
 
 import com.google.android.material.chip.Chip;
 import com.google.android.material.chip.ChipGroup;
+import com.tvonline.app.data.ChannelRepository;
+import com.tvonline.app.data.PrefsManager;
 import com.tvonline.app.model.Channel;
 import com.tvonline.app.player.AdBlocker;
 import com.tvonline.app.player.TvWebViewClient;
+import com.tvonline.app.ui.ChannelAdapter;
 
 import java.util.ArrayList;
 
@@ -40,7 +45,9 @@ public class PlayerActivity extends AppCompatActivity {
     private LinearLayout normalContainer;
     private FrameLayout fullscreenContainer;
     private ChipGroup chipGroupServers;
+    private TextView tvChannelTitle;
 
+    private PrefsManager prefs;
     private Channel channel;
     private String scriptUrl;
     private String baseOrigin;
@@ -56,6 +63,7 @@ public class PlayerActivity extends AppCompatActivity {
         getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
         setContentView(R.layout.activity_player);
 
+        prefs = new PrefsManager(this);
         channel = (Channel) getIntent().getSerializableExtra("channel");
         scriptUrl = getIntent().getStringExtra("script_url");
         baseOrigin = getIntent().getStringExtra("base_origin");
@@ -71,7 +79,7 @@ public class PlayerActivity extends AppCompatActivity {
         normalContainer = findViewById(R.id.normalContainer);
         fullscreenContainer = findViewById(R.id.fullscreenContainer);
         chipGroupServers = findViewById(R.id.chipGroupServers);
-        TextView tvChannelTitle = findViewById(R.id.tvChannelTitle);
+        tvChannelTitle = findViewById(R.id.tvChannelTitle);
         ImageButton btnBack = findViewById(R.id.btnBack);
         ImageButton btnReload = findViewById(R.id.btnReload);
 
@@ -83,6 +91,7 @@ public class PlayerActivity extends AppCompatActivity {
 
         setupWebView(blockedDomains);
         buildServerChips();
+        setupQuickChannelsList();
 
         getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
             @Override
@@ -96,6 +105,40 @@ public class PlayerActivity extends AppCompatActivity {
         });
 
         loadChannelStream(channel.servers.get(0).embedId);
+    }
+
+    private void setupQuickChannelsList() {
+        RecyclerView rvQuickChannels = findViewById(R.id.rvQuickChannels);
+        rvQuickChannels.setLayoutManager(new GridLayoutManager(this, 2));
+
+        ChannelAdapter quickAdapter = new ChannelAdapter(prefs, new ChannelAdapter.OnChannelActionListener() {
+            @Override
+            public void onChannelClick(Channel selected) {
+                switchChannel(selected);
+            }
+
+            @Override
+            public void onFavoriteToggle(Channel selected) {
+                // Guardado automáticamente por ChannelAdapter
+            }
+        });
+        rvQuickChannels.setAdapter(quickAdapter);
+
+        ChannelRepository repository = new ChannelRepository(this, prefs);
+        repository.loadConfig((config, fromRemote) -> {
+            if (config != null && config.channels != null) {
+                quickAdapter.setItems(config.channels);
+            }
+        });
+    }
+
+    private void switchChannel(Channel newChannel) {
+        if (newChannel == null || newChannel.servers.isEmpty()) return;
+        this.channel = newChannel;
+        prefs.setLastChannelId(newChannel.id);
+        tvChannelTitle.setText(newChannel.name);
+        buildServerChips();
+        loadChannelStream(newChannel.servers.get(0).embedId);
     }
 
     @SuppressLint("SetJavaScriptEnabled")
