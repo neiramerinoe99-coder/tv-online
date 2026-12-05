@@ -92,48 +92,65 @@
                     android:paddingHorizontal="16dp"
                     android:paddingBottom="16dp">
 
-                    <!-- Hero Banner -->
-                    <LinearLayout
+                    <!-- Hero Banner con Ilustración Integrada -->
+                    <RelativeLayout
                         android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
+                        android:layout_height="160dp"
                         android:background="@drawable/bg_hero_banner"
-                        android:orientation="vertical"
-                        android:padding="18dp"
+                        android:padding="14dp"
                         android:layout_marginTop="4dp">
 
-                        <TextView
+                        <LinearLayout
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:background="@drawable/bg_pill_live"
-                            android:paddingHorizontal="12dp"
-                            android:paddingVertical="4dp"
-                            android:text="●  TV EN DIRECTO"
-                            android:textColor="@color/text_primary"
-                            android:textSize="11sp"
-                            android:textStyle="bold" />
+                            android:orientation="vertical"
+                            android:layout_centerVertical="true"
+                            android:layout_alignParentStart="true"
+                            android:layout_toStartOf="@+id/ivHeroIllustration"
+                            android:layout_marginEnd="8dp">
 
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_marginTop="12dp"
-                            android:text="Canales de\nTelevisión"
-                            android:textColor="@color/text_primary"
-                            android:textSize="24sp"
-                            android:textStyle="bold"
-                            android:lineSpacingExtra="2dp" />
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:background="@drawable/bg_pill_live"
+                                android:paddingHorizontal="10dp"
+                                android:paddingVertical="3dp"
+                                android:text="●  TV EN DIRECTO"
+                                android:textColor="@color/text_primary"
+                                android:textSize="10sp"
+                                android:textStyle="bold" />
 
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_marginTop="8dp"
-                            android:background="@drawable/bg_pill_accent"
-                            android:paddingHorizontal="14dp"
-                            android:paddingVertical="4dp"
-                            android:text="en Vivo"
-                            android:textColor="@color/text_primary"
-                            android:textSize="18sp"
-                            android:textStyle="bold" />
-                    </LinearLayout>
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:text="Canales de\nTelevisión"
+                                android:textColor="@color/text_primary"
+                                android:textSize="20sp"
+                                android:textStyle="bold"
+                                android:lineSpacingExtra="2dp" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:background="@drawable/bg_pill_accent"
+                                android:paddingHorizontal="12dp"
+                                android:paddingVertical="3dp"
+                                android:text="en Vivo"
+                                android:textColor="@color/text_primary"
+                                android:textSize="14sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+
+                        <ImageView
+                            android:id="@+id/ivHeroIllustration"
+                            android:layout_width="150dp"
+                            android:layout_height="match_parent"
+                            android:layout_alignParentEnd="true"
+                            android:src="@drawable/bg_girl_tv"
+                            android:scaleType="fitCenter" />
+                    </RelativeLayout>
 
                     <!-- Continuar viendo -->
                     <LinearLayout
@@ -247,40 +264,78 @@
                     android:layout_weight="1" />
             </LinearLayout>
 
-            <!-- VISTA 3: AJUSTES -->
-            <LinearLayout
+            <!-- VISTA 3: AJUSTES CON FIRMA SERIGRAFIADA -->
+            <RelativeLayout
                 android:id="@+id/viewSettings"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
-                android:orientation="vertical"
                 android:padding="20dp"
                 android:visibility="gone">
 
-                <TextView
+                <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Ajustes"
-                    android:textColor="@color/text_primary"
-                    android:textSize="20sp"
-                    android:textStyle="bold"
-                    android:layout_marginBottom="16dp" />
+                    android:orientation="vertical"
+                    android:layout_alignParentTop="true">
 
-                <Button
-                    android:id="@+id/btnForceSync"
-                    android:layout_width="match_parent"
-                    android:layout_height="52dp"
-                    android:text="Forzar actualización de canales"
-                    android:backgroundTint="@color/accent"
-                    android:textColor="@color/text_primary" />
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Ajustes"
+                        android:textColor="@color/text_primary"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="16dp" />
 
-                <TextView
-                    android:id="@+id/tvSyncStatus"
+                    <Button
+                        android:id="@+id/btnForceSync"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:text="Forzar actualización de canales"
+                        android:backgroundTint="@color/accent"
+                        android:textColor="@color/text_primary" />
+
+                    <TextView
+                        android:id="@+id/tvSyncStatus"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="13sp" />
+                </LinearLayout>
+
+                <!-- Firma serigrafiada bonita al fondo al centro -->
+                <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="12dp"
-                    android:textColor="@color/text_secondary"
-                    android:textSize="13sp" />
-            </LinearLayout>
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginBottom="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="For kriss pollito"
+                        android:textColor="#E0AA3E"
+                        android:textSize="24sp"
+                        android:textStyle="italic"
+                        android:fontFamily="cursive"
+                        android:shadowColor="#7B4DFF"
+                        android:shadowDx="2"
+                        android:shadowDy="2"
+                        android:shadowRadius="3"
+                        android:letterSpacing="0.04" />
+                    
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="♥ Hecho con cariño ♥"
+                        android:textColor="#8A92B2"
+                        android:textSize="11sp"
+                        android:layout_marginTop="4dp" />
+                </LinearLayout>
+            </RelativeLayout>
         </FrameLayout>
     </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
 
